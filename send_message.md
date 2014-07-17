@@ -15,9 +15,9 @@ RISE adds 3 - 6 additional encodings for specific purpos.
 
 # Arguments
 
-`From` - bitmessage address of sender (binary)
-`To` - bitmessage address of receiver (binary)
-`Subject` - message subject
-`Text` - message body
+1. `From` - bitmessage address of sender (binary)
+2. `To` - bitmessage address of receiver (binary)
+3. `Subject` - message subject
+4. `Text` - message body
 
 All arguments is treated as binaries.
