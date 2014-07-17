@@ -1,6 +1,7 @@
 # send_message/4, 5
 
 `send_message(From, To, Subject, Text)`
+
 `send_message(From, To, Subject, Text, Encoding)`
 
 # Description
