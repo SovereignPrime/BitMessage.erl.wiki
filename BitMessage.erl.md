@@ -11,6 +11,7 @@ It exports the fallowing functions:
 3. [ send_broadcast/4 ](send_broadcast) Sends a broadcast message (future feature, not fully implemented yet)
 4. [ subscribe_broadcast/1 ](subscribe_broadcast) Subscribes to broadcasts from a sender
 5. [ get_message/1 ](get_message) Returns a message from database by message id (hash)
+6. [generate_address](generate_address) Generates new keypair and address
 
 ## Behaviour callbacks
 
