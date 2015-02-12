@@ -199,6 +199,23 @@ Attachments:' + list of encoded attachment structures</code>
 
 Further values for the message encodings can be decided upon by the community. Any MIME or MIME-like encoding format, should they be used, should make use of Bitmessage's 8-bit bytes.
 
+=== Attachment structure ===
+
+{|class="wikitable"
+! Field Size !! Description !! Data type !! Comments
+|-
+| 1+||file_name||var_str||
+|-
+| 64||merkle_root||uchar[]||Merkle tree root of filechunks
+|-
+| 1+||file_size||var_int||Size of attachment file
+|-
+| 1+||chunk_list||var_list||List of chunk hashes
+|-
+| 32||uchar[]||key||Private key to derypt attachment
+|}
+
+
 ====Pubkey bitfield features====
 {|class="wikitable"
 ! Bit!! Name !! Description
