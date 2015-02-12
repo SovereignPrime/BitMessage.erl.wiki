@@ -191,6 +191,10 @@ Bitmessage uses [https://en.wikipedia.org/wiki/Integrated_Encryption_Scheme ECIE
 |-
 | 2 || SIMPLE || UTF-8. Uses 'Subject' and 'Body' sections. No MIME is used. 
 <code>messageToTransmit = 'Subject:' + subject + '\n' + 'Body:' + message</code>
+|-
+| 3 || SIMPLE || UTF-8. Uses 'Subject' and 'Body' sections. No MIME is used. 
+<code>messageToTransmit = 'Subject:' + subject + '\n' + 'Body:' + message + '\n' +
+Attachments:' + list of encoded attachment structures</code>
 |}
 
 Further values for the message encodings can be decided upon by the community. Any MIME or MIME-like encoding format, should they be used, should make use of Bitmessage's 8-bit bytes.
